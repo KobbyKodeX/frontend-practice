@@ -35,4 +35,8 @@ document.querySelectorAll(".gallery-img").forEach(el => {
 })
 document.querySelectorAll(".card").forEach(el => {
     observer.observe(el);
-})
+});
+
+function triggerAlert() {
+    alert("Page will be uploaded soon. Thank you!")
+};
